@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Krzysztof Buczynski, PHP developer in Manchester working mostly with Totara, Moodle and Laravel." />
+    <script>
+      // Set the theme before first paint: saved choice, else the system setting.
+      document.documentElement.dataset.theme =
+        localStorage.getItem('theme') ||
+        (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')
+    </script>
+    <link rel="icon" href="/favicon.ico" />
+    <title>Krzysztof Buczynski</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
