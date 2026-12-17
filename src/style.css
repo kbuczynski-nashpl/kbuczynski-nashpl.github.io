@@ -1,0 +1,87 @@
+:root,
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --page: #12151b;
+  --chrome: #171a21;
+  --editor: #1c2028;
+  --border: #2b303b;
+  --text: #d7dce5;
+  --muted: #8a93a3;
+  --gutter: #5b6373;
+  --accent: #9a9ff5;
+  --line-hl: rgb(154 159 245 / 0.09);
+  --hover: rgb(255 255 255 / 0.05);
+  --selected: rgb(154 159 245 / 0.16);
+  --shadow: 0 24px 70px rgb(0 0 0 / 0.45);
+
+  --t-kw: #d98cf0;
+  --t-str: #a6d684;
+  --t-num: #f0a86a;
+  --t-type: #f2cd6b;
+  --t-fn: #73b8ff;
+  --t-var: #f29191;
+  --t-op: #9aa3b5;
+  --t-key: #7fcfdc;
+  --t-com: #6f788b;
+  --t-strong: #ffffff;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --page: #e6e8ee;
+  --chrome: #f1f2f6;
+  --editor: #fdfdfe;
+  --border: #d9dce5;
+  --text: #1e232d;
+  --muted: #5f6879;
+  --gutter: #a2a8b5;
+  --accent: #4f54c4;
+  --line-hl: rgb(79 84 196 / 0.07);
+  --hover: rgb(0 0 0 / 0.04);
+  --selected: rgb(79 84 196 / 0.12);
+  --shadow: 0 24px 60px rgb(30 35 50 / 0.16);
+
+  --t-kw: #9b2bc0;
+  --t-str: #2f7a1d;
+  --t-num: #b05a00;
+  --t-type: #8a6500;
+  --t-fn: #1d5fc4;
+  --t-var: #c0392b;
+  --t-op: #5a6273;
+  --t-key: #0a7486;
+  --t-com: #868d9c;
+  --t-strong: #000000;
+}
+
+:root {
+  --mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --sans: 'IBM Plex Sans', system-ui, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font: 400 0.9rem/1.5 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
